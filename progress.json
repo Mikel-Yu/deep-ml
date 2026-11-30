@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:46:38.038Z",
+  "generated_at": "2026-11-30T08:28:45.345Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1638,6 +1638,19 @@
       "last_pushed_at": "2026-11-29T09:46:37.188Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:401": {
+      "kind": "problem",
+      "id": "401",
+      "title": "Exponential Moving Average (EMA) for Diffusion Model Weights",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/401",
+      "path": "problems/0401-exponential-moving-average-ema-for-diffusion-model-weights",
+      "first_solved_at": "2026-11-30T08:28:43.844Z",
+      "last_pushed_at": "2026-11-30T08:28:43.844Z",
+      "language": "python",
+      "lines": 19
     }
   }
 }
