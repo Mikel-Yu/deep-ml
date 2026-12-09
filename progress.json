@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:20:22.995Z",
+  "generated_at": "2026-12-09T11:20:46.009Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1856,7 +1856,7 @@
       "url": "https://www.deep-ml.com/problems/898",
       "path": "problems/0898-backprop-a-linear-layer-by-hand",
       "first_solved_at": "2026-12-09T11:20:21.799Z",
-      "last_pushed_at": "2026-12-09T11:20:21.799Z",
+      "last_pushed_at": "2026-12-09T11:20:44.722Z",
       "language": "python",
       "lines": 10
     }
