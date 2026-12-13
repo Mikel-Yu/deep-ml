@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:58:02.801Z",
+  "generated_at": "2026-12-13T00:23:46.840Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -1896,6 +1896,19 @@
       "path": "problems/1220-create-and-inspect-a-tensor",
       "first_solved_at": "2026-12-11T23:58:02.146Z",
       "last_pushed_at": "2026-12-11T23:58:02.146Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:908": {
+      "kind": "problem",
+      "id": "908",
+      "title": "Implement LayerNorm from Scratch",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/908",
+      "path": "problems/0908-implement-layernorm-from-scratch",
+      "first_solved_at": "2026-12-13T00:23:45.089Z",
+      "last_pushed_at": "2026-12-13T00:23:45.089Z",
       "language": "python",
       "lines": 10
     }
