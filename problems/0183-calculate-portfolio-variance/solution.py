@@ -17,4 +17,4 @@ def calculate_portfolio_variance(cov_matrix: list[list[float]], weights: list[fl
 
     var = weights @ cov_matrix @ weights
 
-    return float(var)
+    return var
