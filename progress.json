@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:55:07.540Z",
+  "generated_at": "2026-12-26T13:08:34.807Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2080,6 +2080,19 @@
       "last_pushed_at": "2026-12-25T11:55:06.672Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:305": {
+      "kind": "problem",
+      "id": "305",
+      "title": "Implement Hard Voting Classifier",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/305",
+      "path": "problems/0305-implement-hard-voting-classifier",
+      "first_solved_at": "2026-12-26T13:08:34.122Z",
+      "last_pushed_at": "2026-12-26T13:08:34.122Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
