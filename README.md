@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**164** solved · 160 problems · 0 labs · 0 math · 4 intuition
+**165** solved · 161 problems · 0 labs · 0 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -62,6 +62,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-09-30 | [solution](problems/0083-dot-product-calculator) |
 | [Dynamic Tanh: Normalization-Free Transformer Activation](https://www.deep-ml.com/problems/128) | easy | 2026-10-31 | [solution](problems/0128-dynamic-tanh-normalization-free-transformer-activation) |
 | [Early Stopping with Patience](https://www.deep-ml.com/problems/913) | easy | 2026-12-16 | [solution](problems/0913-early-stopping-with-patience) |
+| [Exact Match Score with Normalization](https://www.deep-ml.com/problems/325) | easy | 2026-12-31 | [solution](problems/0325-exact-match-score-with-normalization) |
 | [Expected Value and Variance of an n-Sided Die](https://www.deep-ml.com/problems/179) | easy | 2026-10-25 | [solution](problems/0179-expected-value-and-variance-of-an-n-sided-die) |
 | [Exponential Distribution PDF and CDF](https://www.deep-ml.com/problems/340) | easy | 2026-12-24 | [solution](problems/0340-exponential-distribution-pdf-and-cdf) |
 | [Exponential Moving Average (EMA) for Diffusion Model Weights](https://www.deep-ml.com/problems/401) | easy | 2026-11-30 | [solution](problems/0401-exponential-moving-average-ema-for-diffusion-model-weights) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:06:01.042Z",
+  "generated_at": "2026-12-31T10:51:15.655Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -2132,6 +2132,19 @@
       "last_pushed_at": "2026-12-30T15:06:00.066Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:325": {
+      "kind": "problem",
+      "id": "325",
+      "title": "Exact Match Score with Normalization",
+      "difficulty": "easy",
+      "category": "NLP",
+      "url": "https://www.deep-ml.com/problems/325",
+      "path": "problems/0325-exact-match-score-with-normalization",
+      "first_solved_at": "2026-12-31T10:51:14.673Z",
+      "last_pushed_at": "2026-12-31T10:51:14.673Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
